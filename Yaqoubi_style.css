@@ -1,0 +1,190 @@
+/* ================== Base Styles ================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f8;
+  color: #222;
+}
+
+header {
+  background: linear-gradient(135deg, #4a90e2, #7b4397);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 14px;
+}
+
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 15px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+/* ================== SECTION 1: NAV BAR ================== */
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.main-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  position: relative;
+}
+
+.main-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  height: 3px;
+  width: 0;
+  background: white;
+  transition: 0.3s;
+}
+
+.main-nav a:hover::after {
+  width: 100%;
+}
+
+/* Demo nav links */
+.nav-demo a {
+  margin-right: 20px;
+  color: #4a90e2;
+  font-weight: bold;
+  position: relative;
+  text-decoration: none;
+}
+
+.nav-demo a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  height: 2px;
+  width: 0;
+  background: #4a90e2;
+  transition: 0.3s;
+}
+
+.nav-demo a:hover::after {
+  width: 100%;
+}
+
+/* ================== SECTION 2: BUTTONS ================== */
+
+.button-group {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  background: #4a90e2;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-grow:hover {
+  transform: scale(1.15);
+}
+
+/* Glowing button */
+.btn-pulse {
+  background: #7b4397;
+  animation: glow 1.4s infinite;
+}
+
+@keyframes glow {
+  0% {
+    box-shadow: 0 0 0 rgba(123, 67, 151, 0.6);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(123, 67, 151, 1);
+  }
+  100% {
+    box-shadow: 0 0 0 rgba(123, 67, 151, 0.6);
+  }
+}
+
+/* ================== SECTION 3: TEXT ================== */
+
+.intro-text {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: slideUp 1.2s forwards;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================== SECTION 4: SPRITE ================== */
+
+.sprite-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.rabbit-sprite {
+  width: 128px;
+  height: 128px;
+  background: url("7966228.jpg") no-repeat;
+  animation: run 1s steps(8) infinite;
+}
+
+@keyframes run {
+  from {
+    background-position: 0 0;
+  }
+
+  to {
+    background-position: -1024px 0;
+  }
+}
+
+/* ================== FOOTER ================== */
+
+footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  color: #444;
+}
